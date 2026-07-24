@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /dp-rldcii5q.html
+Disallow: /api/
+
+Sitemap: https://detropick.com/sitemap.xml

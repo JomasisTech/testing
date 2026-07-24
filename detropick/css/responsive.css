@@ -1,0 +1,74 @@
+/* ==========================================================================
+   DetroPick — Responsive Overrides
+   Mobile-first base lives in style.css; this file layers in tablet/desktop.
+   ========================================================================== */
+
+/* ---------- Tablet: 640px+ ---------- */
+@media (min-width: 640px) {
+  .container { padding-inline: 32px; }
+
+  .hero__meta { gap: 14px 34px; }
+
+  .about-values { grid-template-columns: 1fr; }
+
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+
+  .who-grid { grid-template-columns: repeat(2, 1fr); }
+  .pros-cons { grid-template-columns: repeat(2, 1fr); }
+
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+  .category-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+}
+
+/* ---------- Small desktop / large tablet: 860px+ ---------- */
+@media (min-width: 860px) {
+  .nav-toggle { display: none; }
+
+  .nav-menu {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    padding: 0;
+    gap: 6px;
+    background: transparent;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    inset: auto;
+    overflow: visible;
+  }
+  .nav-menu a {
+    padding: 8px 14px;
+    border-bottom: none;
+    font-size: 0.94rem;
+    border-radius: var(--radius-pill);
+    transition: background-color 0.18s var(--ease), color 0.18s var(--ease);
+  }
+  .nav-menu a:hover { background: var(--color-bg-alt); }
+  .nav-menu a.is-active { background: var(--color-accent-soft); color: var(--color-accent-dark); }
+
+  body.nav-open { overflow: auto; }
+
+  .about-grid { grid-template-columns: 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1.3fr 1fr; }
+
+  .product-detail__layout { grid-template-columns: 380px 1fr; }
+
+  .newsletter-band { flex-direction: row; align-items: center; justify-content: space-between; padding: 44px 48px; }
+  .newsletter-band .newsletter-form { max-width: 380px; }
+
+  .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; }
+
+  .product-grid { grid-template-columns: repeat(3, 1fr); }
+  .category-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+}
+
+/* ---------- Desktop: 1100px+ ---------- */
+@media (min-width: 1100px) {
+  .section { padding-block: 76px; }
+  .hero { padding-block: 64px 80px; }
+
+  .stat-row { max-width: 480px; }
+
+  .product-grid { grid-template-columns: repeat(4, 1fr); }
+}

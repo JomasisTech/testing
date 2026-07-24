@@ -1,0 +1,9 @@
+{
+  "name": "detropick-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DetroPick — static skincare review site with a minimal serverless admin backend (Vercel Functions + Vercel KV).",
+  "dependencies": {
+    "@vercel/kv": "^2.0.0"
+  }
+}
